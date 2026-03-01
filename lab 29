@@ -1,0 +1,19 @@
+import pandas as pd
+import seaborn as sns
+import matplotlib.pyplot as plt
+
+a = pd.read_csv("data/day29_correlations.csv")
+
+b = a.corr()
+print(b)
+plt.figure()
+sns.heatmap(b)
+plt.show()
+
+plt.figure()
+plt.scatter(a["feature_x"], a["feature_y"])
+plt.show()
+
+plt.figure()
+plt.scatter(a["feature_x"], a["feature_z"])
+plt.show()
